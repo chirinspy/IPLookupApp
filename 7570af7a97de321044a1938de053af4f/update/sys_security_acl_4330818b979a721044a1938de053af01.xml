@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Default access control on u_ipaddressinfo</description>
+        <local_or_existing>Local</local_or_existing>
+        <name>u_ipaddressinfo</name>
+        <operation display_value="delete">delete</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-12 01:44:50</sys_created_on>
+        <sys_id>4330818b979a721044a1938de053af01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_ipaddressinfo</sys_name>
+        <sys_package display_value="IPLookup" source="7570af7a97de321044a1938de053af4f">7570af7a97de321044a1938de053af4f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">7570af7a97de321044a1938de053af4f</sys_scope>
+        <sys_update_name>sys_security_acl_4330818b979a721044a1938de053af01</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-12 01:44:50</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>
